@@ -1,4 +1,6 @@
-# Applied Machine Learning for Business Analytics
+# Applied Machine Learning Portfolio
+
+**Business Analytics | Predictive Modelling | Explainable AI**
 
 **Prabaseelan Vettivelu | Master of Financial Data Analytics | Ontario Tech University**
 
